@@ -33,6 +33,17 @@ Este repositorio contiene un libro sobre Business Intelligence (BI) estructurado
 - `tools.md`
 - `books.md`
 
+## Sitio web con GitHub Pages
+
+Este proyecto puede publicarse como sitio web usando GitHub Pages.
+
+1. Sube el repositorio a GitHub.
+2. Ve a `Settings` > `Pages` del repositorio.
+3. En `Source`, selecciona la carpeta `docs`.
+4. Guarda la configuración.
+
+El contenido del sitio se genera desde `docs/index.md` y las páginas de capítulo en `docs/*.md`.
+
 ## Licencia
 
 Este proyecto usa la licencia MIT. Puedes revisar el archivo `LICENSE` para más detalles.
